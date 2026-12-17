@@ -1,0 +1,11 @@
+﻿*.pem
+*.csv
+.aws/
+credentials
+*-log.txt
+ud*.sh
+item*.json
+key*.json
+val*.json
+policy*.json
+*.env
